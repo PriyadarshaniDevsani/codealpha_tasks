@@ -1,0 +1,80 @@
+[
+    {
+        "question": "What is a student project?",
+        "variations": ["Explain student projects", "What does project development mean?"],
+        "answer": "A student project is a practical application of technical or theoretical knowledge to solve a problem or demonstrate a concept. It helps students develop problem-solving, research, and technical skills."
+    },
+    {
+        "question": "How do I choose a project idea?",
+        "variations": ["Suggest a project idea", "How can I find a good project topic?"],
+        "answer": "Start by identifying a real-world problem or an area that interests you. Consider your skills, available resources, project duration, and the complexity of the idea before making a choice."
+    },
+    {
+        "question": "How do I check project feasibility?",
+        "variations": ["Is my project idea possible?", "How can I evaluate my project idea?"],
+        "answer": "Check whether the project can be completed with your available time, technical skills, tools, budget, and resources. Divide the idea into smaller tasks to understand its practical requirements."
+    },
+    {
+        "question": "Which programming language should I use?",
+        "variations": ["What language is best for projects?", "Should I use Python or Java?"],
+        "answer": "Choose a programming language based on your project requirements. Python is useful for AI, automation, and data science. Java is suitable for object-oriented applications, while C and C++ are useful for understanding programming fundamentals."
+    },
+    {
+        "question": "What is the software development life cycle?",
+"variations": [
+    "Explain SDLC",
+    "What are the stages of software development?",
+    "What is SDLC and why is it important?"
+],        "answer": "The Software Development Life Cycle (SDLC) is a structured process that includes planning, requirement analysis, design, development, testing, deployment, and maintenance."
+    },
+    {
+        "question": "How do I start developing a project?",
+        "variations": ["What is the first step in project development?", "How can I begin coding my project?"],
+        "answer": "Begin by defining the problem and project objectives. Gather requirements, select suitable technologies, prepare a basic design, divide the work into modules, and then start implementation."
+    },
+    {
+        "question": "What is a project prototype?",
+        "variations": ["Explain prototype", "Why do we create a prototype?"],
+        "answer": "A prototype is an early working model of a project. It helps demonstrate the main idea, test basic functionality, identify design problems, and collect feedback before developing the complete application."
+    },
+    {
+        "question": "How do I select the right technology stack?",
+        "variations": ["What technologies should I use?", "How do I choose project tools?"],
+        "answer": "Select technologies according to project requirements, complexity, scalability, available resources, and your team's knowledge. Choose tools that support the project's objectives rather than selecting technologies only because they are popular."
+    },
+    {
+        "question": "What is debugging?",
+        "variations": ["How do I find coding errors?", "What should I do when my program fails?"],
+        "answer": "Debugging is the process of identifying, analyzing, and correcting errors in a program. Read error messages carefully, reproduce the issue, inspect the relevant code, and test the correction."
+    },
+    {
+        "question": "How should I test my project?",
+        "variations": ["What is software testing?", "How can I check whether my application works?"],
+        "answer": "Test each feature using different inputs and situations. Check normal cases, invalid inputs, boundary conditions, and unexpected situations. Record errors and verify that corrections work properly."
+    },
+    {
+        "question": "What is project documentation?",
+        "variations": ["Why is documentation important?", "What should a project report contain?"],
+        "answer": "Project documentation explains the purpose, requirements, design, technologies, implementation, testing, and results of a project. It helps others understand how the application works and how it was developed."
+    },
+    {
+        "question": "What should I include in a project report?",
+        "variations": ["How do I prepare a project report?", "What are the sections of project documentation?"],
+        "answer": "A project report generally includes a title page, abstract, introduction, problem statement, objectives, existing and proposed systems, methodology, system design, implementation, testing, results, conclusion, and references."
+    },
+    {
+        "question": "How do I prepare for a project viva?",
+        "variations": ["How can I explain my project in viva?", "What questions can be asked during project evaluation?"],
+        "answer": "Understand your project's problem statement, objectives, architecture, technologies, important code sections, features, limitations, and future scope. Practise explaining the project clearly and answering questions about your own implementation."
+    },
+    {
+        "question": "What is version control?",
+        "variations": ["Explain Git", "Why should I use GitHub?"],
+        "answer": "Version control is a system for tracking changes in project files over time. Git is a popular version control system, and GitHub provides an online platform to host repositories and collaborate on projects."
+    },
+    {
+        "question": "What is the future scope of a project?",
+        "variations": ["How do I write future enhancements?", "What improvements can be added later?"],
+        "answer": "Future scope describes possible improvements and additional features that can be developed later. These may include better performance, additional functionality, improved security, scalability, and integration with other technologies."
+    }
+]
